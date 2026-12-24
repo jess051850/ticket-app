@@ -1,0 +1,334 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KazePass — 熱門演唱會</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="42154c938f1d37c7===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#9B2F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C2410C',
+        'light-on-primary-container': '#FFECE7',
+        'light-secondary': '#006D30',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#92F5A4',
+        'light-on-secondary-container': '#007233',
+        'light-tertiary': '#0051AF',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0069DE',
+        'light-on-tertiary-container': '#ECF0FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9F6',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#FAF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FAF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#E9E8E5',
+        'light-surface-container-highest': '#E3E2DF',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#FFDBD0',
+        'light-on-surface-variant': '#59413A',
+        'light-outline': '#8D7168',
+        'light-outline-variant': '#E1BFB5',
+        'light-inverse-surface': '#2F312F',
+        'light-inverse-on-surface': '#F2F1EE',
+        'light-inverse-primary': '#FFB59D',
+        'dark-primary': '#FFB59D',
+        'dark-on-primary': '#5D1800',
+        'dark-primary-container': '#C2410C',
+        'dark-on-primary-container': '#FFECE7',
+        'dark-secondary': '#79DB8D',
+        'dark-on-secondary': '#003916',
+        'dark-secondary-container': '#007635',
+        'dark-on-secondary-container': '#97FAA8',
+        'dark-tertiary': '#ADC6FF',
+        'dark-on-tertiary': '#002E69',
+        'dark-tertiary-container': '#0069DE',
+        'dark-on-tertiary-container': '#ECF0FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E3E2DF',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383938',
+        'dark-surface-container-lowest': '#0D0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#292A29',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E3E2DF',
+        'dark-surface-variant': '#59413A',
+        'dark-on-surface-variant': '#E1BFB5',
+        'dark-outline': '#A88A81',
+        'dark-outline-variant': '#59413A',
+        'dark-inverse-surface': '#E3E2DF',
+        'dark-inverse-on-surface': '#2F312F',
+        'dark-inverse-primary': '#AC3400',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Noto Sans TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md-mobile': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=Space+Mono:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col relative pb-24">
+
+    <!-- Top App Bar -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">confirmation_number</span>
+        </span>
+        <span class="font-display text-title-lg text-light-on-surface" data-design-text-token="title-lg">KazePass</span>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <!-- COMPONENT: button-icon -->
+        <button id="search-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="搜尋演唱會" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span class="material-symbols-outlined text-[20px]">search</span>
+        </button>
+
+        <!-- COMPONENT: button-icon -->
+        <a href="../electronic-ticket/ElectronicTicket.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="我的電子票券" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span class="material-symbols-outlined text-[20px]">qr_code_2</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-page-margin pt-gutter-md flex flex-col gap-gutter-lg">
+
+      <!-- Page Heading & Filter Chips -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-headline-lg-mobile text-light-on-surface" data-design-text-token="headline-lg-mobile">熱門演唱會</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">近期開賣與焦點現場演出</p>
+        </div>
+
+        <div id="filter-chips" class="flex items-center gap-gutter-sm overflow-x-auto" role="tablist" aria-label="篩選演出狀態">
+          <button type="button" role="tab" aria-selected="true" data-filter="all" class="filter-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-sm">全部</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="on-sale" class="filter-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <span data-design-text-token="label-sm">熱賣中</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="upcoming" class="filter-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+            <span data-design-text-token="label-sm">即將開賣</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Concert Cards List -->
+      <section id="concert-list" class="grid grid-cols-1 gap-gutter-md" aria-label="熱門演唱會列表">
+
+        <!-- Concert 1: Featured (Fujii Kaze) -->
+        <!-- COMPONENT: card-action -->
+        <article data-status="on-sale" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="concert-card w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+          <a href="../concert-overview/ConcertOverview.html" class="block w-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDh23PaEI2Wc6xuaggafZSAN69o7Ayf2sqY7c2WIZL78wJ27fIq5oDHJS3jL_lVmVcGzaaPuk8OZv3rgxKHncx_COOhYUtvoJrJzp0fl4hWcsN06_5vjQktUiCZKcUqd_DQLPNqN4wP7iPh6HeJt2btoBlIb6P_veAf6jcWe7dFG0i4wcT1yep8zY41gowC8IZpYLVvSquBHvsAinnW36ccLiO_h9RwBjpujldZYm5O76fCsbQ" alt="Fujii Kaze 台北小巨蛋演唱會現場視覺" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="f2e5ff5ea10d0563===../../images/concert_hero.jpg">
+          </a>
+          <div class="p-gutter-md flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <!-- COMPONENT: badge-success -->
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">熱賣中</span>
+                </span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">2026.05.16</span>
+              </div>
+              <h2 class="font-display text-title-lg text-light-on-surface text-balance" data-design-text-token="title-lg">
+                Fujii Kaze Best of Asia 2026 台北站
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">台北小巨蛋 Taipei Arena</p>
+            </header>
+
+            <footer class="flex items-center justify-between gap-gutter-md pt-gutter-xs border-t border-light-outline-variant">
+              <span class="font-mono text-mono-lg text-light-primary tabular-nums" data-design-text-token="mono-lg">NT$ 2,400 起</span>
+              <a href="../concert-overview/ConcertOverview.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg">立即搶票</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Concert 2: 告五人 -->
+        <!-- COMPONENT: card-action -->
+        <article data-status="on-sale" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="concert-card w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCwyp25Z-N84-fgd3UcAfgA9CqfN1Af4xiT1QU8L_FakoLWJ8Tkr7IICI67WmVgAKPEuD87NIE7IebDlpRwGleKV13yITDdnSCtvVqyAIRUSvxSxRkwPEQid8s3qPo7ihcfdDyhR7VksbiByeUBhY4jaStXPO5znvtCkwUn_l4aUSuX5I081z380ecwRyMx7ze6fDxXIH2J2_s_Eo5nSPf0A7AY-AZQxrHSdEX9RiawFbKnfKkkunatfuS" alt="告五人高雄巨蛋巡迴演唱會現場舞台" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="0d93daf878721634===../../images/concert_indie_band.jpg">
+          <div class="p-gutter-md flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <!-- COMPONENT: badge-success -->
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">熱賣中</span>
+                </span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">2026.06.06</span>
+              </div>
+              <h2 class="font-title text-title-lg text-light-on-surface text-balance" data-design-text-token="title-lg">
+                告五人 宇宙超有趣 2026 巡迴演唱會
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">高雄巨蛋 K-Arena</p>
+            </header>
+
+            <footer class="flex items-center justify-between gap-gutter-md pt-gutter-xs border-t border-light-outline-variant">
+              <span class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">NT$ 1,800 起</span>
+              <a href="../concert-overview/ConcertOverview.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg">立即搶票</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Concert 3: 9m88 -->
+        <!-- COMPONENT: card-action -->
+        <article data-status="upcoming" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="concert-card w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDzunMIteKZw6ZrKF0lo1tX-3SaPnwSvMdStR-Jt7bMWFGqvVQ97wUzNOhiLHVatuXgVQAzesaFgKBVJAF_YBAoi5AsOwyySN2x_ryYoqXiGLhn1YSv_a_ehPob6GCi-QoaH6J9PyeILVtLrZ_xt1avVsYzz9wWZ2t97jhQ0aXvVQOYnE1HSXtLLax0kys1r-3jQhfkbkKY1XzCu6SazkpC5VQOcywJ87t_GTvhqKSvX9vjrVRBBG0gFA" alt="9m88 台北流行音樂中心專場演出" class="w-full aspect-[16/10] object-cover" data-stitch-original-src="b11cb361abc714ca===../../images/concert_rnb_live.jpg">
+          <div class="p-gutter-md flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <!-- COMPONENT: badge-warning -->
+                <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">
+                  <span data-design-text-token="label-sm">即將開賣</span>
+                </span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">2026.06.20</span>
+              </div>
+              <h2 class="font-title text-title-lg text-light-on-surface text-balance" data-design-text-token="title-lg">
+                9m88 暫時集合 2026 台北專場
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">台北流行音樂中心</p>
+            </header>
+
+            <footer class="flex items-center justify-between gap-gutter-md pt-gutter-xs border-t border-light-outline-variant">
+              <span class="font-mono text-mono-lg text-light-on-surface tabular-nums" data-design-text-token="mono-lg">NT$ 1,600 起</span>
+              <a href="../concert-overview/ConcertOverview.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                <span data-design-text-token="label-lg">查看詳情</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="主導覽列" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin py-gutter-sm grid grid-cols-2 gap-gutter-md">
+      <a href="ConcertHome.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">explore</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">探索演出</span>
+      </a>
+      <a href="../electronic-ticket/ElectronicTicket.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">confirmation_number</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">我的票券</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      var chips = document.querySelectorAll('.filter-chip');
+      var cards = document.querySelectorAll('.concert-card');
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var filter = chip.getAttribute('data-filter');
+
+          chips.forEach(function (c) {
+            c.setAttribute('aria-selected', 'false');
+            c.classList.remove('bg-light-primary', 'text-light-on-primary');
+            c.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+          });
+          chip.setAttribute('aria-selected', 'true');
+          chip.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+          chip.classList.add('bg-light-primary', 'text-light-on-primary');
+
+          cards.forEach(function (card) {
+            var status = card.getAttribute('data-status');
+            if (filter === 'all' || status === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

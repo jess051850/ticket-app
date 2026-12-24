@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-primary: #9B2F00;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #C2410C;
+  --color-light-on-primary-container: #FFECE7;
+  --color-light-secondary: #006D30;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #92F5A4;
+  --color-light-on-secondary-container: #007233;
+  --color-light-tertiary: #0051AF;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #0069DE;
+  --color-light-on-tertiary-container: #ECF0FF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FAF9F6;
+  --color-light-on-background: #1A1C1A;
+  --color-light-surface: #FAF9F6;
+  --color-light-surface-dim: #DBDAD7;
+  --color-light-surface-bright: #FAF9F6;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F4F3F0;
+  --color-light-surface-container: #EFEEEB;
+  --color-light-surface-container-high: #E9E8E5;
+  --color-light-surface-container-highest: #E3E2DF;
+  --color-light-on-surface: #1A1C1A;
+  --color-light-surface-variant: #FFDBD0;
+  --color-light-on-surface-variant: #59413A;
+  --color-light-outline: #8D7168;
+  --color-light-outline-variant: #E1BFB5;
+  --color-light-inverse-surface: #2F312F;
+  --color-light-inverse-on-surface: #F2F1EE;
+  --color-light-inverse-primary: #FFB59D;
+
+  --font-display: "Plus Jakarta Sans", "Noto Sans TC", sans-serif;
+  --font-headline: "Noto Sans TC", "Plus Jakarta Sans", sans-serif;
+  --font-title: "Noto Sans TC", "Plus Jakarta Sans", sans-serif;
+  --font-body: "Noto Sans TC", sans-serif;
+  --font-label: "Noto Sans TC", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --radius-sm: 4px;
+  --radius-default: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html {
+    background-color: #FAF9F6;
+    color: #1A1C1A;
+    font-family: "Noto Sans TC", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #FAF9F6;
+    color: #1A1C1A;
+    margin: 0;
+  }
+
+  button,
+  a,
+  [role="radio"],
+  [role="tab"] {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@keyframes sheetSlideUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0.7;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes toastPop {
+  from {
+    transform: translate(-50%, 12px);
+    opacity: 0;
+  }
+  to {
+    transform: translate(-50%, 0);
+    opacity: 1;
+  }
+}
+
+.animate-sheet-up {
+  animation: sheetSlideUp 220ms cubic-bezier(0.2, 0, 0, 1) forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 180ms ease-out forwards;
+}
+
+.animate-toast {
+  animation: toastPop 200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sheet-up,
+  .animate-fade-in,
+  .animate-toast {
+    animation: none;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "KazePass — 熱門演唱會購票與電子票券",
+  "description": "探索近期熱門演唱會、即時選擇票價區域並完成實名制購票，隨時出示電子票券 QR Code 輕鬆入場。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
